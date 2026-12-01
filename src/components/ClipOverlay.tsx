@@ -59,6 +59,7 @@ export default function ClipOverlay({
           const tone = o.tone ?? 'accent';
           const cls = `ov ${on ? 'on' : ''}`;
           const stroke = `var(--ov-${tone})`;
+          if (o.kind === 'caption') return null;
           if (o.kind === 'ring') {
             return <circle key={i} className={cls} cx={X(o.at[0])} cy={Y(o.at[1])} r={R(o.r)} fill="none" stroke={stroke} strokeWidth={9} />;
           }
@@ -114,7 +115,11 @@ export default function ClipOverlay({
         })}
       </svg>
       {overlays.map((o, i) =>
-        o.kind === 'callout' ? (
+        o.kind === 'caption' ? (
+          <div key={i} className={`ov-caption tone-${o.tone ?? 'accent'} ${visible(o) ? 'on' : ''}`}>
+            {o.text}
+          </div>
+        ) : o.kind === 'callout' ? (
           <div
             key={i}
             className={`ov-label tone-${o.tone ?? 'accent'} ${visible(o) ? 'on' : ''}`}

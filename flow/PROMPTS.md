@@ -17,17 +17,23 @@ file names below (for example `legPress.mp4`) and run `node tools/process-flow-c
 
 ## Shared style block
 
-Paste this at the start of every prompt:
+Paste this at the start of every prompt. It makes the clip show correct form **visually**,
+with thin guides and glowing contact points instead of words.
 
-> 3D anatomical fitness illustration, clean medical render style. A female figure with smooth
-> light grey semi-transparent skin showing the muscle anatomy beneath, like an écorché model.
-> The working muscles are highlighted in bright red; all other muscles are pale grey. Plain
-> white studio background with a soft shadow on the floor, even soft lighting, no clutter.
-> Fixed camera, no camera movement, no text, no logo. The movement is slow and controlled,
-> about 2 seconds down and 2 seconds up, and the clip starts and ends in the same position
-> so it loops.
+> 3D anatomical fitness animation in a clean medical illustration style. A female figure with
+> smooth light grey semi-transparent skin that shows the muscle anatomy underneath, like an
+> écorché model. The working muscles glow red; every other muscle is pale grey. Plain white
+> studio background, soft shadow under the figure, soft even lighting, nothing else in frame.
+> Fixed camera, no camera movement, no zoom. No text, no words, no numbers, no captions, no
+> logo, no music. Slow controlled tempo, about 2 seconds down and 2 seconds up, two full
+> repetitions, starting and ending in the same position so the clip loops.
+> Correct form is shown visually, not with words: a thin glowing green line traces the correct
+> spine and stays straight through the whole movement; a faint dotted green path shows the
+> direction the body or the weight travels; the body parts that must stay still (feet, hips,
+> lower back) glow softly green while they are in the right place. The guides are thin,
+> semi-transparent and calm, so the body stays the focus.
 
-Then add the exercise block.
+Then add the exercise block. Each one names what the guides should mark for that movement.
 
 ## Exercise prompts
 
@@ -35,125 +41,147 @@ Then add the exercise block.
 Side view. The figure walks steadily on a treadmill whose deck is tilted slightly uphill,
 posture tall, eyes forward, arms swinging naturally, hands not touching the rails.
 Highlighted red muscles: calves and front of thighs (quadriceps). Continuous walking loop.
+Guides: thin green spine line stays tall and vertical; a faint dotted path shows the foot stepping forward; no hands on the rails.
 
 ### catCow.mp4 — Cat-cow
 Side view. The figure is on hands and knees on a mat, hands under shoulders, knees under hips.
 Slowly rounds the whole back upward into a cat stretch with the head tucked down, then slowly
 lets the belly drop and lifts the head into a cow stretch, then returns to neutral.
 Highlighted red muscles: the muscles along the spine and the abdominals.
+Guides: a thin green line along the spine that curves up in the cat position and dips in the cow position; soft green glow on the hands under the shoulders and knees under the hips, which never move.
 
 ### childsPose.mp4 — Child's pose
 Side view, slightly elevated. The figure kneels on a mat, sits the hips back onto the heels,
 arms stretched forward along the floor, forehead resting down, and breathes slowly, ribs
 gently expanding and relaxing. Almost still. Highlighted red muscles: lower back.
+Guides: soft green glow where the hips rest on the heels and where the forehead rests on the mat; a thin green line along the relaxed spine.
 
 ### openBook.mp4 — Open book
 Three-quarter view from above. The figure lies on her left side on a mat, knees bent and
 stacked, both arms straight out in front with palms together. The top arm lifts and sweeps in
 an arc over the body to the other side, the head follows the hand, the knees stay together on
 the floor, then the arm returns. Highlighted red muscles: mid back and chest.
+Guides: soft green glow on the stacked knees, which stay together on the floor; a faint dotted arc shows the path of the top hand sweeping over to the other side.
 
 ### hipFlexorStretch.mp4 — Half-kneeling hip flexor stretch
 Side view. The figure kneels on one knee on a mat with the other foot flat in front, knee bent
 at ninety degrees, torso upright and hands on the front thigh. She tucks the pelvis under and
 shifts the hips gently forward, holds, then returns. Highlighted red muscles: the front of the
 hip and thigh of the kneeling leg (hip flexors).
+Guides: thin green spine line stays upright; soft green glow at the front of the hip of the kneeling leg where the stretch is felt; a faint dotted path shows the hips moving forward.
 
 ### ninetyNinety.mp4 — 90/90 hip switches
 Three-quarter view from above. The figure sits on a mat with one shin in front and one shin to
 the side, both knees bent at ninety degrees, chest tall, hands on the floor behind her.
 Slowly she rotates both knees over to the other side so the legs mirror, then back.
 Highlighted red muscles: glutes and the sides of the hips.
+Guides: thin green spine line stays tall; a faint dotted arc shows both knees rotating over to the other side; soft green glow on the hands behind the body.
 
 ### hamstringStretch.mp4 — Lying hamstring stretch
 Side view. The figure lies on her back on a mat, one leg flat on the floor, the other leg
 raised straight up with a towel looped around the foot held in both hands. She gently pulls
 the leg a little closer, holds, and releases. Highlighted red muscles: the back of the raised
 thigh (hamstrings).
+Guides: soft green glow on the leg that stays flat on the floor and on the raised knee, which stays almost straight; a thin dotted path shows the raised leg moving gently toward the body.
 
 ### ankleRocks.mp4 — Ankle rocks
 Side view. The figure stands facing a wall, hands on the wall, one foot forward close to the
 wall. She drives the front knee forward toward the wall while the heel stays flat on the
 floor, then rocks back. Repeats slowly. Highlighted red muscles: the calf of the front leg.
+Guides: soft green glow on the front heel, which never lifts; a faint dotted path shows the knee travelling forward toward the wall and back.
 
 ### wallSlides.mp4 — Wall slides
 Front view. The figure stands with her back, head and arms against a wall, elbows bent at
 ninety degrees, forearms against the wall in a goalpost shape. She slides both arms straight
 up the wall keeping wrists and elbows in contact, then slides back down and squeezes the
 shoulder blades. Highlighted red muscles: shoulders and upper back.
+Guides: soft green glow where the lower back, elbows and wrists touch the wall and stay in contact; a faint dotted path shows the hands sliding straight up and down.
 
 ### deepSquatHold.mp4 — Supported deep squat
 Side view. The figure holds a vertical pole with both hands, feet a little wider than hip
 width, toes slightly out. She sits all the way down into a deep squat, heels flat, elbows
 gently pressing the knees out, holds the bottom, then stands up. Highlighted red muscles:
 thighs and glutes.
+Guides: soft green glow on both heels, which stay flat on the floor; thin green spine line stays long; a faint dotted path shows the hips sinking straight down between the feet.
 
 ### legPress.mp4 — Leg press
 Side view. The figure sits reclined in a leg press machine, back and hips on the pad, feet
 flat and hip-width on the platform. She lowers the platform slowly by bending the knees to
 about ninety degrees, lower back staying on the pad, then pushes it back up without locking
 the knees. Highlighted red muscles: front of thighs (quadriceps) and glutes.
+Guides: a thin green line along the backrest shows the lower back and hips pressed to the pad the whole time; soft green glow on both feet, flat and hip-width in the middle of the platform; a faint dotted path shows the platform travelling toward the body and back; at the top the knees stay slightly bent, never locked.
 
 ### latPulldown.mp4 — Lat pulldown
 Front view. The figure sits at a lat pulldown machine, thighs under the pad, hands gripping
 the wide bar overhead. She pulls the bar down to the upper chest with the elbows travelling
 down and back, pauses, then lets the bar rise slowly to a full stretch. Highlighted red
 muscles: the large back muscles (latissimus dorsi) and biceps.
+Guides: thin green spine line stays tall with only a slight lean back; a faint dotted path shows the bar travelling down to the upper chest; soft green glow on the elbows as they drive down and back.
 
 ### legCurl.mp4 — Seated leg curl
 Side view. The figure sits in a seated leg curl machine, back against the pad, the roller pad
 above the ankles, legs extended forward. She curls the heels down and back under the seat,
 pauses, then returns slowly. Highlighted red muscles: the back of the thighs (hamstrings).
+Guides: soft green glow on the hips and back, which stay pressed to the seat and pad; a faint dotted arc shows the heels curling down and under the seat.
 
 ### chestPress.mp4 — Chest press machine
 Side view. The figure sits upright in a chest press machine with handles at mid-chest height.
 She pushes the handles forward until the arms are nearly straight, then returns slowly until a
 light stretch across the chest. Highlighted red muscles: chest and triceps.
+Guides: soft green glow on the shoulders, which stay down and back against the pad; a faint dotted path shows the handles moving straight forward and back; thin green spine line against the backrest.
 
 ### gluteBridge.mp4 — Glute bridge
 Side view. The figure lies on her back on a mat, knees bent, feet flat near the hips, arms at
 her sides. She pushes through the heels and lifts the hips until the body forms a straight
 line from shoulders to knees, squeezes at the top, then lowers slowly. Highlighted red
 muscles: glutes and hamstrings.
+Guides: a thin green line from the shoulders to the knees that becomes straight at the top of the bridge; soft green glow on both heels pushing into the mat.
 
 ### deadBug.mp4 — Dead bug
 Side view, slightly elevated. The figure lies on her back on a mat with both arms pointing
 to the ceiling and both knees bent over the hips. She slowly lowers the right arm overhead
 and the left leg toward the floor at the same time, lower back pressed into the mat, then
 returns, then the other side. Highlighted red muscles: abdominals.
+Guides: soft green glow on the lower back, which stays pressed into the mat the whole time; faint dotted paths show the opposite arm and leg lowering toward the floor.
 
 ### boxSquat.mp4 — Box squat to bench
 Side view. The figure stands in front of a flat bench, feet shoulder width, toes slightly
 out, arms out in front. She pushes the hips back and sits down slowly with the chest up
 until she lightly touches the bench, then stands up by pushing the floor away. Bodyweight
 only, no barbell. Highlighted red muscles: thighs and glutes.
+Guides: thin green spine line stays long with the chest up; a faint dotted path shows the hips travelling back and down to the bench; soft green glow on both feet, flat and shoulder-width.
 
 ### cableRow.mp4 — Seated cable row
 Side view. The figure sits on a low row cable machine, feet on the footplate, knees slightly
 bent, chest up, holding a V handle with arms long. She pulls the handle to the belly button
 with the elbows close to the sides, squeezes the shoulder blades, then returns slowly.
 Highlighted red muscles: mid back and biceps.
+Guides: thin green spine line stays upright and does not rock back; a faint dotted path shows the handle moving straight to the belly button; soft green glow on the elbows close to the sides.
 
 ### hipAbductor.mp4 — Hip abductor machine
 Front view. The figure sits in a hip abductor machine, back against the pad, knees together
 against the outer pads. She pushes the knees apart slowly against the pads, pauses at the
 widest point, then returns slowly. Highlighted red muscles: the outer hips (gluteus medius).
+Guides: soft green glow on the back against the pad and the hands on the handles; faint dotted arcs show both knees opening outward and returning slowly.
 
 ### shoulderPress.mp4 — Shoulder press machine
 Front view. The figure sits in a shoulder press machine, back against the pad, handles at
 about ear height. She presses the handles straight up without locking the elbows hard, then
 lowers slowly to ear height. Highlighted red muscles: shoulders (deltoids) and triceps.
+Guides: thin green spine line stays against the backrest with no arching; a faint dotted path shows the handles pressing straight up; at the top the elbows stay slightly bent.
 
 ### inclinePushup.mp4 — Incline push-up on a bar
 Side view. The figure holds a horizontal bar fixed at chest height with hands slightly wider
 than shoulders, body in a straight line leaning toward the bar, feet on the floor. She lowers
 the chest to the bar slowly with elbows about forty-five degrees from the body, then pushes
 back up. Highlighted red muscles: chest, shoulders and triceps.
+Guides: a thin green line from the head to the heels that stays perfectly straight through the movement; a faint dotted path shows the chest moving to the bar and back.
 
 ### birdDog.mp4 — Bird dog
 Side view. The figure is on hands and knees on a mat with a flat back. She slowly reaches the
 right arm straight forward and the left leg straight back at the same time, holds steady,
 then returns and does the other side. Highlighted red muscles: lower back and glutes.
+Guides: a thin green line along the back that stays flat and level; soft green glow on the supporting hand and knee, which do not move; faint dotted paths show the arm reaching forward and the leg reaching back.
 
 ### hipHinge.mp4 — Hip hinge with a stick
 Side view. The figure stands holding a light wooden stick vertically along her back so it
@@ -161,12 +189,15 @@ touches the back of the head, the upper back and the tailbone. She pushes the hi
 soft knees and a straight back, leaning the torso forward while all three points stay in
 contact with the stick, then squeezes the glutes to stand tall. Highlighted red muscles:
 glutes and hamstrings.
-
+Guides: the stick along the back glows green where it touches the head, upper back and tailbone, and all three stay in contact; a faint dotted path shows the hips travelling backward; the knees stay softly bent.
 ## Checking a clip before you keep it
 
 - The movement matches the description (right joints bend, right direction).
 - Two arms, two legs, hands and feet look normal through the whole clip.
 - The red muscles are the ones named.
+- The green guides are thin and calm. If they are thick, cluttered or turn into text, re-roll;
+  if two re-rolls still add words, remove the "Correct form is shown visually..." sentences
+  and let the app show a short caption instead.
 - Camera does not move and nothing else is in the scene.
 - The first and last second look alike (makes the loop clean).
 

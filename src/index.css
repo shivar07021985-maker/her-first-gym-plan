@@ -403,7 +403,7 @@ select:focus {
 .anim-controls {
   position: absolute;
   right: 8px;
-  bottom: 8px;
+  top: 8px;
   display: flex;
   gap: 6px;
 }
@@ -854,4 +854,32 @@ select:focus {
 .ov-label.on {
   opacity: 1;
   transform: translate(-50%, -50%) scale(1);
+}
+
+.ov-caption {
+  position: absolute;
+  left: 10px;
+  right: 10px;
+  bottom: 10px;
+  padding: 7px 12px;
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.94);
+  color: #1b1735;
+  font-size: 0.9rem;
+  font-weight: 700;
+  line-height: 1.25;
+  text-align: center;
+  border-left: 5px solid var(--ov-accent);
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.18);
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+.ov-caption.tone-good {
+  border-left-color: var(--ov-good);
+}
+.ov-caption.tone-warn {
+  border-left-color: var(--ov-warn);
+}
+.ov-caption.on {
+  opacity: 1;
 }
