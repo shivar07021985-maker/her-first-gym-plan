@@ -803,8 +803,42 @@ select:focus {
   display: block;
   width: 100%;
   height: auto;
-  aspect-ratio: 1 / 1;
-  max-height: 42vh;
-  object-fit: cover;
-  background: var(--surface-2);
+  max-height: 46vh;
+  object-fit: contain;
+  background: #f4f4f6;
+}
+.anim-markers {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+.anim-marker {
+  position: absolute;
+  width: 30px;
+  height: 30px;
+  margin: -15px 0 0 -15px;
+  border-radius: 50%;
+  background: var(--accent);
+  color: var(--accent-text);
+  font-weight: 800;
+  font-size: 0.95rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 0 0 3px rgba(255, 255, 255, 0.9), 0 2px 8px rgba(0, 0, 0, 0.3);
+  animation: markerPulse 2s ease-in-out infinite;
+}
+@keyframes markerPulse {
+  0%,
+  100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.12);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .anim-marker {
+    animation: none;
+  }
 }

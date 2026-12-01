@@ -6,4 +6,11 @@ export interface MediaClip {
   mp4: string;
   poster?: string;
 }
-export const media: Record<string, Partial<Record<MediaView, MediaClip>>> = {};
+export const media: Record<string, Partial<Record<MediaView, MediaClip>>> = {
+  "legPress": {
+    "side": {
+      "mp4": "media/legPress_side.mp4",
+      "poster": "media/legPress_side.webp"
+    }
+  }
+};

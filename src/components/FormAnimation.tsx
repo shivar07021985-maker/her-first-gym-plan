@@ -1,5 +1,6 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { animations } from '../data/animations';
+import { annotations } from '../data/annotations';
 import { media, type MediaView } from '../data/media';
 import { renderFrame } from '../animation/engine';
 import type { RenderedFrame } from '../animation/engine';
@@ -25,19 +26,22 @@ const BASE = import.meta.env.BASE_URL;
  * paused; side/front buttons switch the view where more than one exists.
  */
 export default function FormAnimation({ animationId, compact, animate = true, exerciseId }: Props) {
-  const clips = media[exerciseId ?? animationId];
+  const id = exerciseId ?? animationId;
+  const clips = media[id];
   if (clips && Object.keys(clips).length > 0) {
-    return <VideoAnimation clips={clips} compact={compact} animate={animate} />;
+    return <VideoAnimation clips={clips} markers={annotations[id]} compact={compact} animate={animate} />;
   }
   return <SvgAnimation animationId={animationId} compact={compact} animate={animate} />;
 }
 
 function VideoAnimation({
   clips,
+  markers,
   compact,
   animate,
 }: {
   clips: NonNullable<(typeof media)[string]>;
+  markers?: (typeof annotations)[string];
   compact?: boolean;
   animate: boolean;
 }) {
@@ -82,6 +86,15 @@ function VideoAnimation({
         aria-label="Exercise demonstration"
         onClick={compact ? undefined : cycleSpeed}
       />
+      {!compact && markers?.[view] && (
+        <div className="anim-markers" aria-hidden="true">
+          {markers[view]!.map((m) => (
+            <span key={m.cue} className="anim-marker" style={{ left: `${m.x * 100}%`, top: `${m.y * 100}%` }}>
+              {m.cue}
+            </span>
+          ))}
+        </div>
+      )}
       {!compact && (
         <div className="anim-controls">
           <button type="button" onClick={cycleSpeed} aria-label="Animation speed">

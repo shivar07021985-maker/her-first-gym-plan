@@ -34,9 +34,11 @@ for (const f of files) {
   const outMp4 = join(OUT, `${id}_${view}.mp4`);
   const outPoster = join(OUT, `${id}_${view}.webp`);
 
-  // Crop to a square centred at cropX (0..1 across the width), then scale.
-  const crop = `crop='min(iw,ih)':'min(iw,ih)':'(iw-min(iw,ih))*${o.cropX}':'(ih-min(iw,ih))/2'`;
-  let vf = `${crop},scale=${SIZE}:${SIZE}:flags=lanczos`;
+  // Default: keep the full 16:9 frame (machines need the width), trim 4% off the right edge
+  // where Flow puts its sparkle mark, and scale to 640 wide. Set square: true for a centred crop.
+  let vf = o.square
+    ? `crop='min(iw,ih)':'min(iw,ih)':'(iw-min(iw,ih))*${o.cropX}':'(ih-min(iw,ih))/2',scale=${SIZE}:${SIZE}:flags=lanczos`
+    : `crop=iw*0.96:ih:0:0,scale=640:-2:flags=lanczos`;
   const trim = [];
   if (o.start > 0) trim.push('-ss', String(o.start));
   if (o.dur > 0) trim.push('-t', String(o.dur));
@@ -50,7 +52,7 @@ for (const f of files) {
     execFileSync('ffmpeg', ['-y', '-loglevel', 'error', ...trim, '-i', input, '-vf', vf, '-an',
       '-c:v', 'libx264', '-profile:v', 'main', '-pix_fmt', 'yuv420p', '-crf', '27', '-preset', 'slow', '-movflags', '+faststart', outMp4]);
   }
-  execFileSync('ffmpeg', ['-y', '-loglevel', 'error', '-i', outMp4, '-frames:v', '1', '-vf', 'scale=320:320', '-q:v', '70', outPoster]);
+  execFileSync('ffmpeg', ['-y', '-loglevel', 'error', '-i', outMp4, '-frames:v', '1', '-vf', 'scale=480:-2', '-q:v', '70', outPoster]);
   console.log(`processed ${id} -> ${outMp4}`);
 }
 execFileSync('node', ['tools/build-media-manifest.mjs'], { stdio: 'inherit' });
