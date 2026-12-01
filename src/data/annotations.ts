@@ -20,11 +20,11 @@ export type Overlay =
 export const annotations: Record<string, Partial<Record<'side' | 'front' | 'top', Overlay[]>>> = {
   legPress: {
     side: [
-      // Rep 1: set-up. Rep 2: the movement. (10 s loop, two reps.)
-      { kind: 'caption', text: 'Feet flat, hip-width, middle of the platform', t: [0, 2.5], tone: 'good' },
-      { kind: 'caption', text: 'Lower back stays on the pad', t: [2.5, 5], tone: 'good' },
-      { kind: 'caption', text: 'Lower slowly, knees to about 90°', t: [5, 7.5], tone: 'accent' },
-      { kind: 'caption', text: 'Push through the whole foot, don’t lock the knees', t: [7.5, 10], tone: 'accent' },
+      // 7.9 s loop, two reps: 0-4 s set-up cues, 4-7.9 s movement cues.
+      { kind: 'caption', text: 'Feet flat, hip-width, middle of the platform', t: [0, 2.2], tone: 'good' },
+      { kind: 'caption', text: 'Lower back stays on the pad', t: [2.2, 4], tone: 'good' },
+      { kind: 'caption', text: 'Lower slowly, knees to about 90°', t: [4, 6], tone: 'accent' },
+      { kind: 'caption', text: 'Push through the whole foot, don’t lock the knees', t: [6, 8], tone: 'accent' },
     ],
   },
 };

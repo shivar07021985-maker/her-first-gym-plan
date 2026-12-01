@@ -16,7 +16,7 @@ export const media: Record<string, Partial<Record<MediaView, MediaClip>>> = {
       "poster": "media/legPress_side.webp",
       "w": 640,
       "h": 376,
-      "duration": 10
+      "duration": 7.92
     }
   }
 };
