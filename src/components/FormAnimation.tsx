@@ -57,6 +57,15 @@ function VideoAnimation({
 
   const cycleSpeed = () => setSpeed((s) => (s === 'normal' ? 'slow' : s === 'slow' ? 'paused' : 'normal'));
 
+  // Thumbnails: a still poster is far cheaper than many autoplaying videos on a phone.
+  if (compact && clip.poster) {
+    return (
+      <div className="anim-box">
+        <img className="anim-video" src={BASE + clip.poster} alt="" loading="lazy" />
+      </div>
+    );
+  }
+
   return (
     <div className="anim-box">
       <video
