@@ -4,6 +4,7 @@ import { annotations } from '../data/annotations';
 import { media, type MediaView } from '../data/media';
 import { renderFrame } from '../animation/engine';
 import type { RenderedFrame } from '../animation/engine';
+import ClipOverlay from './ClipOverlay';
 import FigureSvg from './FigureSvg';
 
 interface Props {
@@ -86,15 +87,7 @@ function VideoAnimation({
         aria-label="Exercise demonstration"
         onClick={compact ? undefined : cycleSpeed}
       />
-      {!compact && markers?.[view] && (
-        <div className="anim-markers" aria-hidden="true">
-          {markers[view]!.map((m) => (
-            <span key={m.cue} className="anim-marker" style={{ left: `${m.x * 100}%`, top: `${m.y * 100}%` }}>
-              {m.cue}
-            </span>
-          ))}
-        </div>
-      )}
+      {!compact && markers?.[view] && <ClipOverlay videoRef={ref} overlays={markers[view]!} w={clip.w} h={clip.h} />}
       {!compact && (
         <div className="anim-controls">
           <button type="button" onClick={cycleSpeed} aria-label="Animation speed">
